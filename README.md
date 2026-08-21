@@ -65,3 +65,4 @@ Run `npm test` to verify pure local-day behavior, including the supplied India e
 
 For the requested 5–10 minute demo, use the concise [walkthrough script](WALKTHROUGH.md). It covers the UI, database invariant, server-side streaks, and the local-day module.
 # habit-tracker-with-streaks
+# habit-tracker-with-streaks
